@@ -18,7 +18,7 @@ The dataset contains 51,717 restaurant records and 8 columns.
 * location – Restaurant Location
 * rest_type – Restaurant Type
 * approx_cost – Approximate Cost for Two People
-* 
+  
 # ✨ Project Features
 
 * Data Cleaning and Preprocessing
@@ -33,13 +33,7 @@ The dataset contains 51,717 restaurant records and 8 columns.
   
 # 🛠️ Tech Stack
 
-Python 
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Jupyter Notebook
-Streamlit
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Streamlit
 
 # 💼 Business Problem
 
@@ -61,10 +55,10 @@ Supports better business and marketing decisions.
 
 * The dataset contains more than 51K restaurant records.
 * Restaurant ratings and customer votes help evaluate restaurant popularity.
-. Online ordering is an important feature in the restaurant industry.
+* Online ordering is an important feature in the restaurant industry.
 * Restaurant distribution varies across different locations.
 * Restaurant costs differ based on location and restaurant type.
-*Customer ratings provide useful insights into restaurant performance.
+* Customer ratings provide useful insights into restaurant performance.
 
 # 🏁 Conclusion
 
